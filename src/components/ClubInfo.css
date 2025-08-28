@@ -1,0 +1,14 @@
+.club-info {
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+}
+
+.achievements, .team {
+  margin: 20px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
